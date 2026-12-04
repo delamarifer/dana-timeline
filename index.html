@@ -1,5 +1,68 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dana timeline</title></head>
-<body><p>Build in progress.</p></body></html>
+<title>Dana timeline, December 2026 to May 2027</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <div class="main">
+    <div class="toolbar no-print">
+      <h1 class="title">Dana planning calendar<small>December 2026 to May 2027</small></h1>
+      <button class="btn on" id="viewAll">Six months</button>
+      <button class="btn" id="viewOne">One month</button>
+      <span id="navOne" hidden>
+        <button class="btn" id="prevM">&larr;</button>
+        <button class="btn" id="nextM">&rarr;</button>
+      </span>
+      <span class="spacer"></span>
+      <button class="btn" id="exportBtn">Export JSON</button>
+      <button class="btn" id="importBtn">Import JSON</button>
+      <button class="btn" id="resetBtn">Reset to committed version</button>
+      <button class="btn" id="printBtn">Print</button>
+      <input type="file" id="fileIn" accept="application/json,.json" hidden>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div id="months"></div>
+  </div>
+  <aside class="side no-print">
+    <h3>Backlog</h3>
+    <div class="backlog" id="backlog" data-drop="backlog"></div>
+    <button class="btn" id="addBacklog" style="margin-top:8px">+ Add item</button>
+    <p class="note">Drag an item onto a day, onto a "Sometime this month" strip, or back here. Dashed means proposed, solid means decided. Edits save in this browser automatically. Export JSON when you are done, then commit the file.</p>
+  </aside>
+</div>
+
+<div class="mask" id="mask" hidden>
+  <div class="dlg">
+    <h3 id="dlgTitle">Edit item</h3>
+    <div class="fld"><label for="fTitle">Title</label><input id="fTitle" type="text"></div>
+    <div class="row2">
+      <div class="fld"><label for="fWs">Workstream</label><select id="fWs"></select></div>
+      <div class="fld"><label for="fStatus">Status</label><select id="fStatus"><option value="proposed">Proposed</option><option value="decided">Decided</option></select></div>
+    </div>
+    <div class="row2">
+      <div class="fld"><label for="fDate">Date</label><input id="fDate" type="date"></div>
+      <div class="fld"><label for="fMonth">Or month</label><select id="fMonth"></select></div>
+    </div>
+    <div class="row2">
+      <div class="fld"><label for="fOwner">Owner</label><select id="fOwner"></select></div>
+      <div class="fld"><label for="fOwner2">Owner, free text</label><input id="fOwner2" type="text" placeholder="Used when owner is Other"></div>
+    </div>
+    <div class="fld"><label for="fMilestone">Proposal milestone</label><input id="fMilestone" type="text" placeholder="For example M4 boards seated"></div>
+    <div class="fld"><label for="fNotes">Notes</label><textarea id="fNotes"></textarea></div>
+    <div class="dlg-actions">
+      <button class="btn danger" id="dlgDelete">Delete</button>
+      <span class="spacer"></span>
+      <button class="btn" id="dlgCancel">Cancel</button>
+      <button class="btn primary" id="dlgSave">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="data/events.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

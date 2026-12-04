@@ -1,0 +1,65 @@
+// Committed event data. Loaded by a script tag so the page also works from file://
+// Keep this in sync with data/events.json when you commit after a session.
+window.COMMITTED_DATA = {
+  "workstreams": [
+    { "id": "boston",      "label": "Boston site",            "color": "#2E6F9E" },
+    { "id": "kc",          "label": "Kansas City (Mattie Rhodes)", "color": "#C0603A" },
+    { "id": "colombia",    "label": "Colombia (MMUC)",        "color": "#3E7D52" },
+    { "id": "advisors",    "label": "Advisors",               "color": "#7A5AA6" },
+    { "id": "clinicians",  "label": "Clinicians and safety",  "color": "#B04A6E" },
+    { "id": "legal",       "label": "Legal and neurolaw",     "color": "#8A6E22" },
+    { "id": "workshops",   "label": "Workshops and co-design","color": "#D08A2C" },
+    { "id": "evaluation",  "label": "Evaluation",             "color": "#2A8080" },
+    { "id": "admin",       "label": "Grants and admin",       "color": "#6B7280" },
+    { "id": "conferences", "label": "Conferences and travel", "color": "#4A5FA5" },
+    { "id": "away",        "label": "Away",                   "color": "#9AA0A6" }
+  ],
+  "events": [
+    { "id": "f1", "title": "Participatory Law Scholarship Convening application due (submitted)", "workstream": "admin", "date": "2026-12-04", "dateEnd": null, "month": null, "status": "decided", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "f2", "title": "Mattie Rhodes co-design call on workshop activities", "workstream": "kc", "date": "2026-12-11", "dateEnd": null, "month": null, "status": "decided", "owner": "Fernanda", "notes": "With the Mattie Rhodes team. Confirm whether this is 11 or 18 December.", "milestone": "" },
+    { "id": "f3", "title": "ARO MidWinter Meeting, San Francisco", "workstream": "conferences", "date": "2027-02-05", "dateEnd": "2027-02-10", "month": null, "status": "decided", "owner": "Fernanda", "notes": "Fernanda away.", "milestone": "" },
+    { "id": "f4", "title": "PLS Convening at Temple, Philadelphia (if accepted)", "workstream": "conferences", "date": "2027-03-12", "dateEnd": null, "month": null, "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "f5", "title": "MIT HEALS annual symposium", "workstream": "conferences", "date": "2027-04-08", "dateEnd": null, "month": null, "status": "decided", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "f6", "title": "Away", "workstream": "away", "date": "2026-12-26", "dateEnd": "2027-01-04", "month": null, "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+
+    { "id": "m1", "title": "Project launch", "workstream": "admin", "date": null, "dateEnd": null, "month": "2027-01", "status": "decided", "owner": "Fernanda", "notes": "Project period starts 1 January 2027.", "milestone": "M1 to M3 launch and partnerships" },
+    { "id": "m2", "title": "Goal 2 pre-assessment in both directions, partners and research team", "workstream": "evaluation", "date": null, "dateEnd": null, "month": "2027-01", "status": "decided", "owner": "Fernanda", "notes": "", "milestone": "M1 Goal 2 pre-assessment" },
+    { "id": "m3", "title": "Start the continuous decision log", "workstream": "evaluation", "date": null, "dateEnd": null, "month": "2027-01", "status": "decided", "owner": "Fernanda", "notes": "", "milestone": "M1 decision log" },
+    { "id": "m4", "title": "Advisory board recruitment begins", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "M1 to M3 advisory board recruitment" },
+    { "id": "m5", "title": "Stakeholder and power mapping at each site, before recruitment", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Partner", "notes": "Happens at each site before any recruitment.", "milestone": "M1 to M3 stakeholder and power mapping" },
+    { "id": "m6", "title": "Early CLBB neurolaw outreach", "workstream": "legal", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "Partnership is sought by M9, so outreach starts early.", "milestone": "M9 CLBB partnership" },
+    { "id": "m7", "title": "Paid lived-experience co-investigator and board co-chair appointed", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "Window M1 to M2, January to February.", "milestone": "M1 to M2 lived-experience co-investigator" },
+    { "id": "m8", "title": "Evaluation plan preregistered", "workstream": "evaluation", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "Window M1 to M2, January to February.", "milestone": "M1 to M2 preregistration" },
+    { "id": "m9", "title": "Trauma-informed clinical psychologist appointed", "workstream": "clinicians", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "Holds veto on participant burden and safety. Window M1 to M3, January to March.", "milestone": "M1 to M3 clinical psychologist" },
+    { "id": "m10", "title": "Independent ethics advisor appointed", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "Window M1 to M3, January to March.", "milestone": "M1 to M3 ethics advisor" },
+    { "id": "m11", "title": "Senior advisor on misuse of neuroscientific accounts, invited", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-03", "status": "proposed", "owner": "Fernanda", "notes": "Window M1 to M3, January to March.", "milestone": "M1 to M3 misuse advisor" },
+    { "id": "m12", "title": "Defense and immigration counsel appointed", "workstream": "legal", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "Window M1 to M4, January to April.", "milestone": "M1 to M4 counsel" },
+    { "id": "m13", "title": "First quarterly partner survey", "workstream": "evaluation", "date": null, "dateEnd": null, "month": "2027-03", "status": "decided", "owner": "Fernanda", "notes": "End of March.", "milestone": "Quarterly partner survey" },
+    { "id": "m14", "title": "Boards seated at all three sites with written decision rights", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-04", "status": "decided", "owner": "Fernanda", "notes": "", "milestone": "M4 boards seated" },
+    { "id": "m15", "title": "Boston board seated with written decision rights", "workstream": "boston", "date": null, "dateEnd": null, "month": "2027-04", "status": "proposed", "owner": "Partner", "notes": "", "milestone": "M4 boards seated" },
+    { "id": "m16", "title": "Mattie Rhodes board seated with written decision rights", "workstream": "kc", "date": null, "dateEnd": null, "month": "2027-04", "status": "proposed", "owner": "Partner", "notes": "", "milestone": "M4 boards seated" },
+    { "id": "m17", "title": "MMUC board seated with written decision rights", "workstream": "colombia", "date": null, "dateEnd": null, "month": "2027-04", "status": "proposed", "owner": "Partner", "notes": "", "milestone": "M4 boards seated" },
+    { "id": "m18", "title": "Priorities document per site plus cross-site synthesis", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-06", "status": "proposed", "owner": "Fernanda", "notes": "Just past the six-month window.", "milestone": "M6 priorities documents" },
+
+    { "id": "w1", "title": "CCB workshops adapted for research literacy", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Partner", "notes": "Step 1 of 4 in the Phase 1 workshop sequence.", "milestone": "Phase 1 workshop sequence" },
+    { "id": "w2", "title": "Reverse listening sessions, advocates and attorneys brief the research team", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-03", "status": "proposed", "owner": "Partner", "notes": "Step 2 of 4. Covers protective-order hearings, custody evaluations, and asylum or VAWA adjudication.", "milestone": "Phase 1 workshop sequence" },
+    { "id": "w3", "title": "Workshops that define research priorities and terms of interpretation", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-04", "status": "proposed", "owner": "Partner", "notes": "Step 3 of 4.", "milestone": "Phase 1 workshop sequence" },
+    { "id": "w4", "title": "Written terms covering decision rights, compensation, scope, exit and identification", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-05", "status": "proposed", "owner": "Fernanda", "notes": "Step 4 of 4.", "milestone": "Phase 1 workshop sequence" },
+
+    { "id": "b1", "title": "Meeting with Libby to settle placement", "workstream": "admin", "date": null, "dateEnd": null, "month": "2026-12", "status": "proposed", "owner": "Libby", "notes": "This working session.", "milestone": "" },
+    { "id": "b2", "title": "Boston anchor partner decision", "workstream": "boston", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "Comes before outreach to the other Boston organizations.", "milestone": "" },
+    { "id": "b3", "title": "Outreach to Boston \"Contact first\" organizations (see stakeholder map)", "workstream": "boston", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "Names live in the private layer only. Still needs the stakeholder map.", "milestone": "" },
+    { "id": "b4", "title": "Spanish-language workshop at Mattie Rhodes", "workstream": "kc", "date": null, "dateEnd": null, "month": "2027-03", "status": "proposed", "owner": "Partner", "notes": "", "milestone": "" },
+    { "id": "b5", "title": "MMUC check-in and site visit", "workstream": "colombia", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b6", "title": "Boston co-design pilot workshop with Mariam (UROP)", "workstream": "workshops", "date": null, "dateEnd": null, "month": "2027-03", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b7", "title": "Rebecca emails a Penn colleague about consulting", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Rebecca", "notes": "Name is in the private layer only.", "milestone": "" },
+    { "id": "b8", "title": "Misuse advisor role, follow-up", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "Name is in the private layer only.", "milestone": "" },
+    { "id": "b9", "title": "Written selection criteria for each advisor role", "workstream": "advisors", "date": null, "dateEnd": null, "month": "2027-01", "status": "proposed", "owner": "Fernanda", "notes": "The proposal fills roles against written criteria.", "milestone": "" },
+    { "id": "b10", "title": "Dana grant routing through BCS, with Libby added as Co-PI", "workstream": "admin", "date": null, "dateEnd": null, "month": "2026-12", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b11", "title": "HEALS Kansas City setup", "workstream": "kc", "date": null, "dateEnd": null, "month": "2027-02", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b12", "title": "IRB preparation for the M7 to M12 imaging pilot", "workstream": "admin", "date": null, "dateEnd": null, "month": "2027-05", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b13", "title": "Check the Dana award letter for reporting dates", "workstream": "admin", "date": null, "dateEnd": null, "month": "2026-12", "status": "proposed", "owner": "Fernanda", "notes": "", "milestone": "" },
+    { "id": "b14", "title": "Ethics advisor candidates (see map)", "workstream": "advisors", "date": null, "dateEnd": null, "month": null, "status": "proposed", "owner": "Fernanda", "notes": "Needs the stakeholder map.", "milestone": "" },
+    { "id": "b15", "title": "Legal and neurolaw candidates (see map)", "workstream": "legal", "date": null, "dateEnd": null, "month": null, "status": "proposed", "owner": "Fernanda", "notes": "Needs the stakeholder map.", "milestone": "" }
+  ]
+};
