@@ -1,0 +1,6 @@
+# Never commit source documents or the named private layer
+data/*.xlsx
+data/*.pdf
+data/*.docx
+data/events.private.json
+.DS_Store
